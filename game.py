@@ -4,6 +4,7 @@ from player import Player
 from game_objects import Tile, Spike, SavePoint, Portal
 from save_system import SaveSystem
 from levels import get_level
+from fonts import get_chinese_font
 
 
 class Game:
@@ -26,9 +27,9 @@ class Game:
         self.rq_disabled = False
 
         self.font_death = pygame.font.Font(None, 64)
-        self.font_hint = pygame.font.Font(None, 36)
+        self.font_hint = get_chinese_font(32)
         self.font_win = pygame.font.Font(None, 72)
-        self.font_button = pygame.font.Font(None, 48)
+        self.font_button = get_chinese_font(40)
 
         self.win_button_rect = pygame.Rect(
             constants.SCREEN_WIDTH // 2 - 100,

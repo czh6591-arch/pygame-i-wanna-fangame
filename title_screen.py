@@ -1,5 +1,6 @@
 import pygame
 import constants
+from fonts import get_chinese_font
 
 
 class Button:
@@ -30,8 +31,8 @@ class TitleScreen:
     def __init__(self, screen):
         self.screen = screen
         self.font_title = pygame.font.Font(None, 72)
-        self.font_button = pygame.font.Font(None, 48)
-        self.font_subtitle = pygame.font.Font(None, 36)
+        self.font_button = get_chinese_font(48)
+        self.font_subtitle = get_chinese_font(32)
 
         self.selected_action = None
         self.has_save = False

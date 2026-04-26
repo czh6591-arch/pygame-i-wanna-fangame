@@ -90,8 +90,8 @@ class Player(pygame.sprite.Sprite):
                 self.rect.bottom = tile.rect.top
                 self.velocity_y = 0
                 self.on_ground = True
-                if self.has_jumped:
-                    self.can_double_jump = False
+                self.can_double_jump = True
+                self.has_jumped = False
             elif self.velocity_y < 0:
                 self.rect.top = tile.rect.bottom
                 self.velocity_y = 0
